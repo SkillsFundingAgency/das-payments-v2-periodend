@@ -6,7 +6,7 @@ jobs:
   displayName: Acceptance Build
 
   pool:
-    name: SLD Build pool - CD
+    name: SLD Build pool - CI
 
   variables:
   - name: SolutionBaseName
